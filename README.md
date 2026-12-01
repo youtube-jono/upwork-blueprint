@@ -2,6 +2,8 @@
 
 Win work on Upwork with Claude Code. Your profile, your job search, your applications and your pipeline, in one folder.
 
+Want the walkthrough, more free blueprints and the prompts from my other videos? Join the [free Automatable community](https://jonocatliff.com/skool-free/github/upwork-blueprint).
+
 The full product goal and review standard are in [VISION.md](VISION.md).
 
 ## Quick start
